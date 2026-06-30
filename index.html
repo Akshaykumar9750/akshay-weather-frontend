@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2 class="app-main-title">Akshay Weather Api</h2>
+        <div class="input-section">
+            <input type="text" id="city-input" class="input-control city-input" value="Meerut" placeholder="Enter City (e.g. Delhi)">
+            <input type="number" id="days-input" class="input-control days-input" value="3" min="1" max="7" placeholder="Days">
+            <button id="search-btn" class="btn-search">Search</button>
+        </div>
+
+        <div class="header">
+            <div>
+                <h1 id="city">Enter City Above</h1>
+                <p id="region">-</p>
+            </div>
+            <div id="status-badge" class="badge">Condition</div>
+        </div>
+
+        <div class="current-weather">
+            <div class="weather-left">
+                <div id="icon-box" class="icon-container">
+                    </div>
+                <div>
+                    <div class="temp" id="current-temp">0°C</div>
+                    <div class="condition" id="condition-text">-</div>
+                </div>
+            </div>
+        </div>
+
+        <h2>Extended Forecast</h2>
+        <div class="forecast-container" id="forecast">
+            </div>
+    </div>
+
+    <script src="weatherIcon.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
